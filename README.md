@@ -125,3 +125,6 @@ Ce projet utilise des ressources de la communauté :
 <div align="center">
   <sub>Dernière mise à jour : 24/04/2025</sub>
 </div> 
+## Requirements
+- Node.js 18+
+- npm or yarn
